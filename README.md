@@ -24,7 +24,7 @@ Modern spatial engineers do not memorize hundreds of method signatures across `f
 
 3. **Prompt-Driven Development & Doc Verification:** Guiding AI tools step by step through a structured prompt chain, then reading official library documentation to verify parameters, axis orders, and edge cases.
 
-Explore the [`prompts/`](./prompts) and [`scripts/`](./scripts) directories to trace the exact progression—from a two-line plain-English prompt to a complete, repeatable district-mapping script.
+Explore the [`prompts/`](./prompts) and [`notebook/`](./notebook) directories to trace the exact progression—from a two-line plain-English prompt to a complete, repeatable district-mapping script.
 
 ## The 3-Tier Curriculum Architecture (90 Hours Total)
 
@@ -84,11 +84,7 @@ Place your vector shapefile (e.g., `education_facilities_points.shp` along with 
 
 ### 3. Execute the Pipeline
 
-Set your target region (`addr_city` or district filter) inside `scripts/generate_district_map.py` and run:
-
-```bash
-python scripts/generate_district_map.py
-```
+Set your target region (`addr_city` or district filter) inside `notebook/education_facilities.ipynb` and run.
 
 The script filters features programmatically, computes the exact geographic bounding box, adds toggleable Esri Light Gray and World Street layers, and exports a standalone interactive HTML map (`education_facilities_pune.html`).
 
